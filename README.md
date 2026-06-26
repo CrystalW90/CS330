@@ -1,1 +1,21 @@
 # CS330
+
+How do I approach designing software?
+What new design skills has your work on the project helped you to craft?
+What design process did you follow for your project work?
+How could tactics from your design approach be applied in future work?
+
+When approaching designing software, keeping the basics in mind is key. I started with knowing my requirements. In this case, the final project rubric listed these clearly. Then I began my planning phase by learning about the basics of OpenGl and the shape meshes available to use for this project. In the design phase I set up my scene and took a photo of it so I would know what my finished product would look like. In the development stage I worked weekly on milestones that helped me understand how to use the different aspects of OpenGl that were needed for this project, such as colors, textures, and lighting. In the testing phase I put all of it together and tweaked my code until it looked as similar as I could get it to the photo I took in my design phase. In what would've been my deployment phase I submitted my project and reflections about my work. In completing the project I learned how to render basic shape meshes, how to add colors and textures to them and how to create lighting effects as well as adjust the lighting on different materials in the scene. Completing the milestones best helped me follow a design process. I started by building my complex object first, then added textures and lastly added lighting to the scene. By breaking down the scene creation into small managable milestones I was able to render a scene that included complex objects, textures, and lighting. This tactic of working through projects in managable allotments of time was very useful for this project and a strategy that I will apply to future work. 
+
+How do I approach developing programs?
+What new development strategies did you use while working on your 3D scene?
+How did iteration factor into your development?
+How has your approach to developing code evolved throughout the milestones, which led you to the project’s completion?
+
+When approaching developing programs, as with developing this scene, working in managable time allotments helped a lot. Iteration was a huge factor in developing this project because each week we were given an assignment to complete that also covered the same material that our project milestone for that week involved. Getting to practice using and deploying these techniques multiple times gave me the skills I needed to apply them to my project. The code I developed became more complex closer to the end of the project so attention to detail and keeping coding best practices in mind was a huge factor leading up to the project's completion. I created sections for each function and object by using appropriate comments and this helped keep my code clean and readable. I also wrote functions that I could call multiple times later to use on each object which kept my code efficient. Each of these approaches helped me to develop and complete my project in a way that displayed what I had learned throughout this process in a clean and clear manner. 
+
+How can computer science help me in reaching my goals?
+How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future educational pathway?
+How do computational graphics and visualizations give you new knowledge and skills that can be applied in your future professional pathway?
+
+Computer science is key in helping me reach my goals as I would like to obtain a position working in 3D software development. This class has been pivotal in teaching me that my career in medical imaging and my future career in software design do not have to be entirely separate. I would ideally like to take the skills I learned in this class and eventually grow a career in writing software for medical imaging systems. In the immediate future, these skills will help me moving forward with my education by giving me a basic understanding of 3D graphics, matrices, and fundemental OpenGl code. In my future professional pathway I would like to build upon these skills to create software that can be used my medical imaging professionals.
